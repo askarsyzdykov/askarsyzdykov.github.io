@@ -28,6 +28,13 @@
   </style>
   <script>
     (function () {
+      // /app/* и /download/ показывают страницу со сторами без смены адреса
+      if (/^\/app\//.test(window.location.pathname) || window.location.pathname === "/download/") {
+        fetch("/download").then(function (response) { return response.text(); }).then(function (html) {
+          document.open(); document.write(html); document.close();
+        });
+        return;
+      }
       if (/^\/wanted\/[^/]+\/?$/.test(window.location.pathname)) {
         fetch("/wanted/index.html").then(function (response) { return response.text(); }).then(function (html) {
           document.open(); document.write(html); document.close();

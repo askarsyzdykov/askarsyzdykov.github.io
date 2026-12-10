@@ -1926,7 +1926,7 @@
         voteBtnText +
         '</button><button id="share" class="secondary share-btn">' +
         shareSvg + '<span>' + t.share + '</span>' +
-        '</button><a class="app-link" href="/app/" id="install-app">' + t.installApp +
+        '</button><a class="app-link" href="/download" id="install-app">' + t.installApp +
         ' →</a></section><section class="panel disclaimer">ⓘ ' + t.disclaimer +
         '</section></aside></section><section class="panel comments"><h2>' + t.comments +
         '</h2><div id="comments-list">' +
